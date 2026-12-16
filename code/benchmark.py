@@ -89,8 +89,8 @@ EXPERIMENTS = {
         'key': 'p9',
         'name': 'P9s forward walking (100 Hz)',
         'neu_exc': [
-            720575940627652358,  # P9 left
-            720575940635872101,  # P9 right
+            720575940627652358,  # P9 right
+            720575940635872101,  # P9 left
         ],
         'neu_exc2': [],
         'neu_slnc': [],
